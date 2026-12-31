@@ -1,0 +1,6 @@
+{
+  "name": "INDANE LPG GAS AGENCY, NALA",
+  "description": "Domestic LPG gas cylinder supply and home delivery service request portal for Nala, Jamtara, Jharkhand (815355). Call 9905381978 for home delivery within our 20 KM service area.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
